@@ -52,7 +52,7 @@ class ScreenRecorder {
 
     // Border
     this.ctx.save();
-    this.ctx.strokeStyle='rgba(255,255,255,0.8)'; this.ctx.lineWidth=3;
+    this.ctx.strokeStyle='#C4201B'; this.ctx.lineWidth=3;
     switch(this.settings.overlayShape){
       case 'circle': this.ctx.beginPath(); this.ctx.arc(x+size/2,y+size/2,size/2,0,Math.PI*2); this.ctx.stroke(); break;
       case 'rectangle': this.ctx.strokeRect(x,y,size,size); break;
